@@ -84,7 +84,7 @@
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/gopaljha16/codexa.git
+   git clone https://github.com/ambrish-yadav/codexa-main.git
    cd codexa
    ```
 
@@ -116,8 +116,7 @@
      npm run dev
      ```
 
-4. **Open your browser:**
-   Visit www.codexa.live
+
 
 ---
 
@@ -127,7 +126,7 @@ We ❤️ contributions! Here’s how to contribute:
 
 1. Fork the repository
 2. Create a feature branch
-   `git checkout -b https://github.com/gopaljha16/codexa`
+   `git checkout -b https://github.com/ambrish-yadav/codexa-main.git
 3. Commit your changes
    `git commit -m "Add: your feature"`
 4. Push to your branch
@@ -138,12 +137,7 @@ Please ensure your code is well-tested and clean before submission.
 
 ---
 
-## 📄 License
 
-This project is licensed under the [MIT License](LICENSE.md).
-Feel free to use, modify, and distribute with proper credit.
-
----
 
 > Made with ❤️ by the **Codexa** 
 
